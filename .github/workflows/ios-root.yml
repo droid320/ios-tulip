@@ -25,7 +25,7 @@ jobs:
           git clone --recursive --depth 1 https://github.com/sgan81/apfs-fuse.git
           cd apfs-fuse
           mkdir b && cd b
-          cmake .. -DCMAKE_BUILD_TYPE=Release
+          cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_POLICY_VERSION_MINIMUM=3.5
           make -j4
           sudo cp apfs-fuse /usr/local/bin/
           apfs-fuse 2>&1 | head -2 || true
